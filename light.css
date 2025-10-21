@@ -1,0 +1,177 @@
+/*
+Primary color - blue
+Secondary - light blue
+Background - white
+Accent - gold
+*/
+
+body {
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: black;
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+/*header and nav*/
+header{
+    background-color: white;
+    text-align: center;
+    margin-top: 0;
+    padding: 5px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.title{
+    color:blue;
+    display: flex;
+    margin-left: 50px;
+}
+
+nav{
+    color:black;
+    padding:5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav a{
+    text-decoration: none;
+    color: black;
+}
+
+.section-hero{
+    background-image:url(assets/images/grad.png);
+    padding: 70px;
+    text-align: center;
+    color: white;
+}
+
+.section-hero h1{
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.section-hero p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.section-header{
+    background-color: rgba(227, 227, 227, 0.4);
+    padding: 50px;
+    text-align: center;
+    color: black;
+}
+
+.section-header h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.section-header p{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: rgb(95, 95, 95);
+}
+
+.cloud{
+    color: blue;
+}
+
+.grid{
+    background-color: rgba(227, 227, 227, 0.614);
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+.grid-faq{
+    background-color: rgba(227, 227, 227, 0.614);
+    padding: 30px;
+
+}
+.faq-container{
+    max-width: 800px;
+    margin: auto;
+    background-color: rgba(227, 227, 227, 0.75);
+    padding: 10px 20px 10px 20px;
+    margin-top: 0;
+    border-radius: 20px;
+
+}
+
+.faq-q{
+    color: blue;
+}
+
+.card{
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2) ;
+    justify-content: space-between;
+    transition: ease;
+    transition-duration: 0.2s;
+}
+
+.card:hover{
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+}
+
+.mk{
+    width: 200px;
+    height: 120px;
+    vertical-align: auto;
+}
+
+.service{
+    width: 250px;
+    height: 250px;
+}
+
+button{
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: white;
+    border: 1px solid blue;
+    color: blue; 
+    width: 120px;
+    height: 40px;
+    font-size: 15px;
+}
+
+button:hover{
+    background-color: blue;
+    border: none;
+    color: white; 
+}
+
+.service-logo{
+    font-size: 40px;
+}
+
+#mode{
+    position: fixed;
+    bottom: 30px;
+    right:30px;
+    border-radius: 50px;
+    width: 75px;
+    height: 75px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid blue;
+}

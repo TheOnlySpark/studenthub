@@ -1,0 +1,180 @@
+/*
+Primary color - blue
+Secondary - light blue
+Background - white
+Accent - gold
+*/
+
+body {
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: white;
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+background-color:#121212;
+}
+/*header and nav*/
+header{
+    background-color: #404040;
+    text-align: center;
+    margin-top: 0;
+    padding: 5px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.title{
+    color:white;
+    display: flex;
+    margin-left: 50px;
+}
+
+nav{
+    color:white;
+    padding:5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+}
+
+.section-hero{
+    background-image:url(assets/images/grad_dark.png);
+    padding: 70px;
+    text-align: center;
+    color: white;
+}
+
+.section-hero h1{
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.section-hero p{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.section-header{
+    background-color: #404040;
+    padding: 50px;
+    text-align: center;
+    color: white;
+}
+
+.section-header h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.section-header p{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: whitesmoke;
+}
+
+.cloud{
+    color: rgb(84, 141, 255);
+}
+
+.grid{
+    background-color: #ffffff40;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+.grid-faq{
+    background-color:#ffffff40;
+    padding: 30px;
+
+}
+.faq-container{
+    max-width: 800px;
+    margin: auto;
+    background-color: #ffffff10;
+    padding: 10px 20px 10px 20px;
+    margin-top: 0;
+    border-radius: 20px;
+
+}
+
+.faq-q{
+    color:rgb(84, 141, 255);
+}
+
+.card{
+    background-color: #ffffff10;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2) ;
+    justify-content: space-between;
+    transition: ease;
+    transition-duration: 0.2s;
+}
+
+.card:hover{
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+}
+
+.mk{
+    width: 200px;
+    height: 120px;
+    vertical-align: auto;
+}
+
+.service{
+    width: 250px;
+    height: 250px;
+}
+
+button{
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #404040;
+    border: 1px solid rgb(84, 141, 255);
+    color: rgb(84, 141, 255); 
+    width: 120px;
+    height: 40px;
+    font-size: 15px;
+}
+
+button:hover{
+    background-color: rgb(84, 141, 255);
+    border: none;
+    color: white; 
+}
+
+.service-logo{
+    font-size: 40px;
+}
+
+#mode{
+    position: fixed;
+    bottom: 30px;
+    right:30px;
+    border-radius: 50px;
+    width: 75px;
+    height: 75px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid rgb(84, 141, 255);
+}
+
+
